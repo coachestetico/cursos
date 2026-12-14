@@ -270,13 +270,16 @@
     if ($("wsp-flotante")) $("wsp-flotante").hidden = false;
     document.body.classList.add("con-barra");
     barra();
+    if (como === "por el video" && !estado.ofertaVideo) { estado.ofertaVideo = true; guardar(); } // solo esto se recuerda al volver
     if (yaEstaba) return;
+    if (como !== "sin video") {
     const boton = document.createElement("a"); // debajo del video: baja a la propuesta sin cortar la clase
     boton.className = "boton ver-oferta aparece";
     boton.href = "#puente";
     boton.innerHTML = `${CONFIG.botonOferta || "Ver la formación y el precio"} <svg class="i"><use href="#abajo"/></svg>`;
     boton.addEventListener("click", e => { e.preventDefault(); evento("clic_ver_oferta", { como }); irALaPropuesta(); });
     document.querySelector(".video-caja").after(boton);
+    }
     setTimeout(mostrarCompra, 5000);
     $("puente").classList.add("aparece");
     if (!estado.oferta) { estado.oferta = true; guardar(); evento("vio_oferta", { como }); }
@@ -507,5 +510,5 @@
     abrirOferta("sin video");
   }
 
-  if (estado.oferta || P.has("oferta") || P.get("prueba") === "oferta") abrirOferta("al volver");
+  if (estado.ofertaVideo || P.has("oferta") || P.get("prueba") === "oferta") abrirOferta("al volver");
 })();
