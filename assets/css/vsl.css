@@ -161,11 +161,6 @@ p { margin: 0; }
 .aviso-video .link { color: #fff; }
 .quien { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 22px; font-size: 15px; color: rgba(255, 255, 255, 0.72); text-align: center; }
 .quien b { color: #fff; }
-.bloqueado {
-  display: flex; align-items: center; justify-content: center; gap: 10px; max-width: 640px; margin: 18px auto 0; padding: 12px 18px;
-  border-radius: 14px; border: 1px dashed rgba(255, 255, 255, 0.22); color: rgba(255, 255, 255, 0.8); font-size: 15px; text-align: left;
-}
-.bloqueado .i { color: var(--acento-claro); width: 22px; height: 22px; }
 
 /* Mientras el curso no tiene video */
 .sin-video .boton-play { display: none; }
@@ -344,6 +339,9 @@ p { margin: 0; }
 .cierre p { max-width: 620px; margin: 16px auto 30px; color: rgba(255, 255, 255, 0.75); font-size: 18px; }
 .cierre .link { color: #fff; }
 .cierre-wsp { margin-top: 22px; font-size: 15px; color: rgba(255, 255, 255, 0.75); }
+/* Hasta que se abre la propuesta, la página es solo el video sobre fondo oscuro */
+body:not(.con-barra) { background: var(--noche); }
+body:not(.con-barra) .pie { display: none; }
 .pie { padding: 28px 20px 36px; text-align: center; font-size: 13px; color: var(--suave); }
 
 /* ---------- Barra fija y WhatsApp ---------- */
@@ -445,7 +443,6 @@ body.paso-el-video .wsp-flotante { opacity: 1; pointer-events: auto; } /* no tap
   .boton-play { top: 45%; }
   .portada:not(.con-imagen) .boton-play { left: 26%; top: 50%; }
   .portada.con-imagen .boton-play { top: 76%; width: 60px; height: 60px; }
-  .bloqueado { margin-inline: 14px; }
   .portada:not(.con-imagen) .portada-etiqueta { max-width: 40%; }
   .puente { padding: 40px 0 36px; }
   .numeros { grid-template-columns: 1fr 1fr; margin-left: 20px; margin-right: 20px; }

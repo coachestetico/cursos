@@ -267,7 +267,6 @@
   function abrirOferta(como) {
     const yaEstaba = !$("oferta").hidden;
     $("oferta").hidden = false;
-    $("bloqueado").hidden = true;
     if ($("wsp-flotante")) $("wsp-flotante").hidden = false;
     document.body.classList.add("con-barra");
     barra();
@@ -277,7 +276,7 @@
     boton.href = "#puente";
     boton.innerHTML = `${CONFIG.botonOferta || "Ver la formación y el precio"} <svg class="i"><use href="#abajo"/></svg>`;
     boton.addEventListener("click", e => { e.preventDefault(); evento("clic_ver_oferta", { como }); irALaPropuesta(); });
-    $("bloqueado").after(boton);
+    document.querySelector(".video-caja").after(boton);
     setTimeout(mostrarCompra, 5000);
     $("puente").classList.add("aparece");
     if (!estado.oferta) { estado.oferta = true; guardar(); evento("vio_oferta", { como }); }
