@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<!-- Se arma solo con armar-afiliados.js: no editar acá. -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Clase gratuita: ¿Por qué tu HIFU no da resultados? · Coach Estético</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Clase gratuita de Dianela Draganov: los errores que limitan tus resultados con HIFU, desde la selección del paciente hasta la profundidad y los parámetros.">
+  <meta property="og:title" content="¿Por qué tu HIFU no da los resultados que esperas?">
+  <meta property="og:description" content="Clase gratuita de Coach Estético: revisa lo que decides antes del primer disparo.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#100b0a">
+  <link rel="icon" href="../../assets/img/logo-coach.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/vsl.css?v=4">
+  <style>:root { --acento: #2f5fd0; --acento-claro: #9ab8ff; --acento-suave: #e8eefb; }</style>
+</head>
+<body>
+  <!-- Íconos (van dentro de la página para que se vean también abriendo el archivo directo) -->
+  <svg class="sprite" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M8 5.6v12.8a.8.8 0 0 0 1.2.7l10.3-6.4a.8.8 0 0 0 0-1.4L9.2 4.9A.8.8 0 0 0 8 5.6z"/></symbol>
+    <symbol id="pausa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></symbol>
+    <symbol id="candado" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="capas" viewBox="0 0 24 24"><path d="m12 3 9.5 4.8L12 12.6 2.5 7.8z"/><path d="m2.5 12.2 9.5 4.8 9.5-4.8"/><path d="m2.5 16.4 9.5 4.8 9.5-4.8"/></symbol>
+    <symbol id="video" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2.5"/><path d="M8 21h8M12 17v4"/><path d="m10.2 8 4.6 2.5-4.6 2.5z"/></symbol>
+    <symbol id="certificado" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M15.6 13.8 17 22l-5-2.8L7 22l1.4-8.2"/><path d="m9.7 9 1.6 1.6L14.4 7.5"/></symbol>
+    <symbol id="escudo" viewBox="0 0 24 24"><path d="M12 22s8-3.8 8-10V5.2L12 2 4 5.2V12c0 6.2 8 10 8 10z"/><path d="m8.8 12 2.2 2.2 4.4-4.4"/></symbol>
+    <symbol id="abajo" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="flecha" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="mudo" viewBox="0 0 24 24"><path d="M11 5 6.5 9H3v6h3.5l4.5 4z"/><path d="m22 9-6 6M16 9l6 6"/></symbol>
+    <symbol id="pdf" viewBox="0 0 24 24"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5"/><path d="M8.5 13h7M8.5 17h5"/></symbol>
+    <symbol id="infinito" viewBox="0 0 24 24"><path d="M12 12c-2-2.7-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.3 6-4zm0 0c2 2.7 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.3-6 4z"/></symbol>
+    <symbol id="diana" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.6"/></symbol>
+    <symbol id="ajustes" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1.5 14h5M9.5 8h5M17.5 16h5"/></symbol>
+    <symbol id="persona" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="mapa" viewBox="0 0 24 24"><path d="m3 6.5 6-3 6 3 6-3v14l-6 3-6-3-6 3z"/><path d="M9 3.5v14M15 6.5v14"/></symbol>
+    <symbol id="sube" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol>
+    <symbol id="alerta" viewBox="0 0 24 24"><path d="M10.3 3.9 2.4 17.5A2 2 0 0 0 4.1 20.5h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4.5M12 17h.01"/></symbol>
+    <symbol id="gota" viewBox="0 0 24 24"><path d="M12 2.8s7 7 7 12.2a7 7 0 0 1-14 0C5 9.8 12 2.8 12 2.8z"/></symbol>
+    <symbol id="frasco" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6.2L4.6 18.4A1.8 1.8 0 0 0 6.2 21h11.6a1.8 1.8 0 0 0 1.6-2.6L14 9.2V3"/><path d="M7.2 15h9.6"/></symbol>
+    <symbol id="brillo" viewBox="0 0 24 24"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16.5v4M17 18.5h4"/></symbol>
+    <symbol id="puntos" viewBox="0 0 24 24"><circle cx="6" cy="6" r="1.4"/><circle cx="12" cy="6" r="1.4"/><circle cx="18" cy="6" r="1.4"/><circle cx="6" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="18" cy="12" r="1.4"/><circle cx="6" cy="18" r="1.4"/><circle cx="12" cy="18" r="1.4"/><circle cx="18" cy="18" r="1.4"/></symbol>
+    <symbol id="tarjeta" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-4.8A8.4 8.4 0 1 1 20.5 11.6z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A9.9 9.9 0 1 0 12 2zm0 18.1a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.1zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></symbol>
+  </svg>
+
+  <!-- ===================== ARRIBA: título y clase ===================== -->
+  <header class="arriba">
+    <div class="barra-marca">
+      <img src="../../assets/img/logo-coach.png" alt="Coach Estético">
+      <span>Clase gratuita · Anatomía del HIFU</span>
+    </div>
+    <div class="arriba-texto">
+      <span class="pildora"><span class="punto"></span>Clase gratuita</span>
+      <h1>Si tu HIFU no da los resultados que esperas, <em>revisa lo que decides antes del primer disparo.</em></h1>
+      <p class="bajada">En esta clase vas a descubrir qué errores pueden estar limitando tus resultados, desde la selección del paciente hasta la elección de la profundidad y los parámetros.</p>
+    </div>
+
+    <div class="video-caja">
+      <div class="video">
+        <div id="reproductor"></div>
+        <button class="video-capa" id="capa-video" type="button" aria-label="Pausar o seguir" hidden></button>
+        <div class="icono-pausa" id="icono-pausa" hidden><span><svg class="i"><use href="#play"/></svg></span></div>
+        <button class="sonido" id="sonido" type="button" hidden><svg class="i"><use href="#mudo"/></svg>Toca para activar el sonido</button>
+        <button class="portada" id="portada" type="button">
+          <img class="portada-tapa" src="../../assets/img/hifu/tapa.jpg" alt="" width="900" height="900">
+          <span class="boton-play"><svg class="i"><use href="#play"/></svg></span>
+          <span class="portada-etiqueta" id="portada-etiqueta">Ver la clase gratuita</span>
+          <span class="portada-titulo">¿Por qué tu HIFU no está dando grandes resultados?</span>
+          <span class="portada-quien">Dianela Draganov · CEO de Coach Estético</span>
+          <span class="portada-duracion" id="portada-duracion" hidden><svg class="i"><use href="#reloj"/></svg><span id="portada-duracion-texto"></span></span>
+        </button>
+      </div>
+      <div class="video-pie" id="video-pie" hidden>
+        <div class="progreso"><div id="progreso-barra"></div></div>
+        <div class="velocidad" aria-label="Velocidad">
+          <button type="button" data-vel="1" aria-pressed="true">1x</button>
+          <button type="button" data-vel="1.25" aria-pressed="false">1.25x</button>
+          <button type="button" data-vel="1.5" aria-pressed="false">1.5x</button>
+        </div>
+      </div>
+      <div class="aviso-video" id="aviso-video" hidden>¿El video no carga? <button class="link" id="aviso-video-boton" type="button">Toca acá para recargar</button>. Igual, abajo ya puedes ver la propuesta.</div>
+      <div class="hueco falta" style="margin-top:14px;min-height:0">Falta: id de YouTube del video editado por Fran y su portada <small>(se cargan en hifu/config.js → video)</small></div>
+    </div>
+
+    <p class="bloqueado" id="bloqueado"><svg class="i"><use href="#candado"/></svg>Mira la clase: antes de que termine se habilita el siguiente paso.</p>
+  </header>
+
+  <!-- ===================== LA PROPUESTA (se abre con el video) ===================== -->
+  <main id="oferta" hidden>
+
+    <section class="puente" id="puente" data-evento="vio_puente">
+      <div class="envoltura">
+        <span class="eyebrow">El siguiente paso</span>
+        <h2>El siguiente paso es saber qué ajustar con el paciente frente a ti y el equipo que tienes</h2>
+        <p>En <b>Anatomía del HIFU</b> aprendes a evaluar, identificar el tejido que quieres tratar y elegir el cartucho y los parámetros según la anatomía de cada paciente y las posibilidades de tu equipo.</p>
+        <a class="boton boton-grande" href="#precio" data-ir-precio="puente">Quiero empezar ya <svg class="i"><use href="#flecha"/></svg></a>
+        <div class="micro">
+          <span><svg class="i"><use href="#check"/></svg>Acceso inmediato</span>
+          <span><svg class="i"><use href="#certificado"/></svg>Certificado digital</span>
+          <span><svg class="i"><use href="#escudo"/></svg>Garantía de 7 días</span>
+        </div>
+        <div class="numeros">
+          <div><b>58</b><span>clases en video</span></div>
+          <div><b>11 h 28 min</b><span>de contenido</span></div>
+          <div><b>5</b><span>módulos</span></div>
+          <div><b>7D a 25D</b><span>y Liposonix</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lo que vas a poder hacer -->
+    <section class="seccion" data-evento="vio_logros">
+      <div class="envoltura">
+        <div class="cabeza">
+          <span class="eyebrow">Lo que vas a dominar</span>
+          <h2>Dejas de disparar por rutina y empiezas a decidir con criterio</h2>
+          <p>No es el aparato, es la técnica. Esto es lo que vas a poder hacer con cada paciente.</p>
+        </div>
+        <div class="logros">
+          <article class="logro">
+            <div class="logro-icono"><svg class="i"><use href="#persona"/></svg></div>
+            <h3>Elegir bien al paciente</h3>
+            <p>Evalúas antes de disparar: tipo de flacidez, grosor del tejido, grasa y si de verdad es candidato a HIFU.</p>
+          </article>
+          <article class="logro">
+            <div class="logro-icono"><svg class="i"><use href="#mapa"/></svg></div>
+            <h3>Demarcar el rostro zona por zona</h3>
+            <p>Mapeas con la Regla de División y distribuyes los disparos según lo que necesita cada área.</p>
+          </article>
+          <article class="logro">
+            <div class="logro-icono"><svg class="i"><use href="#capas"/></svg></div>
+            <h3>Elegir cartucho y profundidad</h3>
+            <p>Sabes qué transductor usar en cada capa y por qué una profundidad equivocada puede terminar en flacidez.</p>
+          </article>
+          <article class="logro">
+            <div class="logro-icono"><svg class="i"><use href="#ajustes"/></svg></div>
+            <h3>Configurar energía y densidad</h3>
+            <p>Ajustas los parámetros paso a paso y evitas el sobretratamiento y la pérdida de volumen.</p>
+          </article>
+          <article class="logro">
+            <div class="logro-icono"><svg class="i"><use href="#diana"/></svg></div>
+            <h3>Sacarle provecho a tu equipo</h3>
+            <p>Del 7D al 22D y 25D: qué cambia entre generaciones y cómo lograr resultados con el equipo que ya tienes.</p>
+          </article>
+          <article class="logro">
+            <div class="logro-icono"><svg class="i"><use href="#sube"/></svg></div>
+            <h3>Sumar HIFU corporal</h3>
+            <p>Protocolo corporal con Liposonix: selección según objetivo, demarcación, aplicación y contraindicaciones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Temario -->
+    <section class="seccion temario" id="temario" data-evento="vio_temario">
+      <div class="envoltura">
+        <div class="cabeza">
+          <span class="eyebrow">Temario</span>
+          <h2>Anatomía del HIFU: Más que un equipo</h2>
+          <p>De qué logra realmente el HIFU a la sesión completa en cabina, con casos y demostraciones prácticas.</p>
+        </div>
+        <div class="temario-resumen">
+          <span class="etiqueta"><svg class="i"><use href="#video"/></svg>58 clases</span>
+          <span class="etiqueta"><svg class="i"><use href="#reloj"/></svg>11 h 28 min</span>
+          <span class="etiqueta"><svg class="i"><use href="#play"/></svg>Demostraciones en cabina</span>
+          <span class="etiqueta"><svg class="i"><use href="#pdf"/></svg>Material en PDF</span>
+        </div>
+        <div class="modulos">
+          <details class="modulo">
+            <summary>
+              <span class="modulo-num">01</span>
+              <span class="modulo-titulo"><b>Introducción al HIFU</b><span>4 clases · 1 h 31 min</span></span>
+              <span class="modulo-pie"><span class="modulo-ver">Ver contenido<svg class="i"><use href="#abajo"/></svg></span></span>
+            </summary>
+            <ul>
+              <li>¿Qué logra realmente el HIFU?</li>
+              <li>Transductores y profundidades</li>
+              <li>Indicaciones y medidas de seguridad</li>
+            </ul>
+          </details>
+          <details class="modulo">
+            <summary>
+              <span class="modulo-num">02</span>
+              <span class="modulo-titulo"><b>Demarcación facial y selección efectiva</b><span>9 clases · 3 h 46 min</span></span>
+              <span class="modulo-pie"><span class="chip-practica"><svg class="i"><use href="#play"/></svg>Con demostración práctica</span><span class="modulo-ver">Ver contenido<svg class="i"><use href="#abajo"/></svg></span></span>
+            </summary>
+            <ul>
+              <li>“El protocolo empieza mucho antes del equipo”</li>
+              <li>Distribución de disparos</li>
+              <li>Parámetros de configuración paso a paso</li>
+              <li>La evolución entre generaciones</li>
+              <li>Demarcación y mapeo facial: la Regla de División</li>
+              <li class="practica">Demostración de caso: explicación de disparos</li>
+              <li class="practica">Demostración práctica: demarcación y aplicación</li>
+              <li class="practica">Demostración práctica: sesión completa</li>
+              <li>Preguntas y respuestas</li>
+            </ul>
+          </details>
+          <details class="modulo">
+            <summary>
+              <span class="modulo-num">03</span>
+              <span class="modulo-titulo"><b>Generaciones de 7D a 22D</b><span>10 clases · 2 h 41 min</span></span>
+              <span class="modulo-pie"><span class="modulo-ver">Ver contenido<svg class="i"><use href="#abajo"/></svg></span></span>
+            </summary>
+            <ul>
+              <li>Estimulación térmica focalizada y capas objetivo</li>
+              <li>Diferenciación de los tejidos alcanzados</li>
+              <li>Mapeo facial para elegir transductores</li>
+              <li>¿Cómo encuentras resultados?</li>
+              <li>Test de precisión</li>
+              <li>Parámetros clave de configuración</li>
+              <li>Diferencias: 7D, 12D MAX, 12D PRO 360, 22D y Liposonix</li>
+              <li>Novedades: cabezal radial y técnica MP multipuntos</li>
+            </ul>
+          </details>
+          <details class="modulo">
+            <summary>
+              <span class="modulo-num">04</span>
+              <span class="modulo-titulo"><b>Abordaje corporal con Liposonix</b><span>13 clases · 54 min</span></span>
+              <span class="modulo-pie"><span class="chip-practica"><svg class="i"><use href="#play"/></svg>Con demostración práctica</span><span class="modulo-ver">Ver contenido<svg class="i"><use href="#abajo"/></svg></span></span>
+            </summary>
+            <ul>
+              <li>Selección según el objetivo terapéutico</li>
+              <li>Fundamentos físicos y mecanismo de acción</li>
+              <li>Equipos, cartuchos y contacto del cabezal</li>
+              <li>Protocolo de aplicación paso a paso</li>
+              <li>Contraindicaciones, beneficios y consideraciones</li>
+              <li>Demarcación y mapeo de la zona</li>
+              <li class="practica">Demostración práctica corporal y resultados</li>
+              <li class="practica">Casos: antes y después</li>
+            </ul>
+          </details>
+          <details class="modulo">
+            <summary>
+              <span class="modulo-num">05</span>
+              <span class="modulo-titulo"><b>Actualización 25D</b><span>14 clases · 2 h 11 min</span></span>
+              <span class="modulo-pie"><span class="modulo-ver">Ver contenido<svg class="i"><use href="#abajo"/></svg></span></span>
+            </summary>
+            <ul>
+              <li>Fundamentos científicos y funcionamiento</li>
+              <li>Sus 3 efectos: térmico, mecánico y cavitacional</li>
+              <li>Evolución de la tecnología: de 3D a 25D</li>
+              <li>Cambios en los cartuchos</li>
+              <li>Aplicación clínica facial y protocolo</li>
+              <li>Aplicación clínica corporal y protocolo</li>
+              <li>4 bloques de preguntas y respuestas</li>
+            </ul>
+          </details>
+          <details class="modulo">
+            <summary>
+              <span class="modulo-num extra">+</span>
+              <span class="modulo-titulo"><b>Guía del estudiante</b><span>8 videos cortos para empezar</span></span>
+              <span class="modulo-pie"><span class="modulo-ver">Ver contenido<svg class="i"><use href="#abajo"/></svg></span></span>
+            </summary>
+            <ul>
+              <li>Cómo ver las clases y descargar el material (PDF y fichas técnicas)</li>
+              <li>Cómo enviar tus dudas de cada clase</li>
+              <li>Ingreso a las clases en vivo</li>
+              <li>Cómo recibes tu certificación</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resultados: casos de cabina y de alumnas (las fotos están en assets/img/hifu) -->
+    <section class="seccion seccion-alt" id="resultados" data-evento="vio_casos">
+      <div class="envoltura">
+        <div class="cabeza">
+          <span class="eyebrow">Resultados reales</span>
+          <h2>Casos en cabina y lo que cuentan las alumnas</h2>
+          <p>Casos de Coach Estético y resultados que nos compartieron alumnas.</p>
+        </div>
+        <div class="carrusel" data-carrusel>
+          <div class="carrusel-pista">
+            <figure class="tarjeta tarjeta-foto"><img src="../../assets/img/hifu/alumna-1.jpg" alt="Antes y después: hifu · al mes de la sesión" width="643" height="640" loading="lazy"><figcaption><span class="sello">Resultado de alumna</span>HIFU · al mes de la sesión</figcaption></figure>
+            <blockquote class="tarjeta tarjeta-cita"><p>“Quiero agradecer por este curso de HIFU. Lo he tenido que ver y re-ver porque siempre entiende uno algo, y quiero compartir este resultado de un mes no más.”</p><footer><span class="cita-ini">P</span><span><b>Paola</b>alumna de Anatomía del HIFU</span></footer></blockquote>
+            <figure class="tarjeta tarjeta-foto"><img src="../../assets/img/hifu/caso-3.jpg" alt="Antes y después: hifu · un mes después" width="640" height="640" loading="lazy"><figcaption><span class="sello">Caso de cabina</span>HIFU · un mes después</figcaption></figure>
+            <blockquote class="tarjeta tarjeta-cita"><p>“Siento que hoy he comenzado a aprender de HIFU por primera vez. Realmente me interesa mucho porque tengo el equipo y creo que no le he dado el uso correcto.”</p><footer><span class="cita-ini">C</span><span><b>Chanelys</b>alumna de Anatomía del HIFU</span></footer></blockquote>
+            <figure class="tarjeta tarjeta-foto"><img src="../../assets/img/hifu/caso-1.jpg" alt="Antes y después: hifu · a los 3 meses" width="640" height="640" loading="lazy"><figcaption><span class="sello">Caso de cabina</span>HIFU · a los 3 meses</figcaption></figure>
+            <figure class="tarjeta tarjeta-foto"><img src="../../assets/img/hifu/caso-2.jpg" alt="Antes y después: hifu · a los 6 meses" width="640" height="640" loading="lazy"><figcaption><span class="sello">Caso de cabina</span>HIFU · a los 6 meses</figcaption></figure>
+          </div>
+          <button class="carrusel-flecha atras" type="button" data-mover="-1" aria-label="Ver anteriores"><svg class="i"><use href="#flecha"/></svg></button>
+          <button class="carrusel-flecha" type="button" data-mover="1" aria-label="Ver más"><svg class="i"><use href="#flecha"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Precio -->
+    <section class="seccion" id="precio" data-evento="vio_precio">
+      <div class="envoltura precio-grilla">
+        <div class="precio-caja">
+          <div class="precio-arriba">
+            <span class="eyebrow" style="color:var(--acento-claro)">Tu inscripción</span>
+            <h3>Anatomía del HIFU: Más que un equipo</h3>
+          </div>
+          <ul class="precio-incluye">
+            <li><svg class="i"><use href="#video"/></svg><span>58 clases en video (11 h 28 min)<small>Teoría, casos y demostraciones prácticas en cabina</small></span></li>
+            <li><svg class="i"><use href="#capas"/></svg><span>Generaciones 7D, 12D, 22D, 25D y Liposonix<small>Qué cambia en cada una y cómo configurarla</small></span></li>
+            <li><svg class="i"><use href="#pdf"/></svg><span>Material descargable en PDF<small>Fichas técnicas, guía de transductores y profundidades</small></span></li>
+            <li><svg class="i"><use href="#certificado"/></svg><span>Certificado digital al finalizar</span></li>
+            <li><svg class="i"><use href="#infinito"/></svg><span>Acceso inmediato e ilimitado<small>Desde la app o la web de Hotmart, a tu ritmo</small></span></li>
+          </ul>
+          <div class="precio-numero">
+            <div class="precio-lista" id="precio-lista" hidden>Antes <s></s><span class="precio-baja" id="precio-baja" hidden></span></div>
+            <div class="precio-valor"><small id="precio-moneda">USD</small><b id="precio-valor">145</b></div>
+            <div class="precio-detalle" id="precio-detalle"></div>
+            <div class="precio-nota" id="precio-nota" hidden></div>
+            <div class="hasta" id="hasta" hidden><svg class="i"><use href="#reloj"/></svg><span id="hasta-texto"></span></div>
+          </div>
+          <div class="precio-botones">
+            <a class="boton boton-grande" data-pago="caja de precio" href="#">Quiero empezar ya <svg class="i"><use href="#flecha"/></svg></a>
+          </div>
+          <p class="medios" data-medio="hotmart"><svg class="i"><use href="#tarjeta"/></svg>Tarjeta, PayPal y medios de pago de tu país, por Hotmart.</p>
+
+          <p class="tu-pais"><label for="pais">Precio para</label> <select id="pais"></select></p>
+
+          <div class="garantia">
+            <div class="garantia-sello"><div><b>7</b><span>días</span></div></div>
+            <p><b>Garantía de 7 días.</b> Si entras y sientes que no es para ti, <span data-medio="hotmart">pides el reembolso desde Hotmart</span> dentro de los 7 días y te devuelven el 100%.</p>
+          </div>
+        </div>
+        <aside class="precio-lado">
+          <img class="precio-tapa" src="../../assets/img/hifu/tapa.jpg" alt="Portada de Anatomía del HIFU: Más que un equipo" width="900" height="900" loading="lazy">
+          <div class="certificado" data-evento="vio_certificado">
+            <img src="../../assets/img/hifu/certificado.jpg" alt="Certificado de Anatomía del HIFU: Más que un equipo de Coach Estético" width="1200" height="848" loading="lazy">
+            <div class="certificado-texto">
+              <b><svg class="i"><use href="#certificado"/></svg>Certifica tu formación en HIFU</b>
+              <p>Al completar la formación recibes tu certificado digital de Coach Estético. Ya está incluido en tu inscripción.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes (las que más llegan por WhatsApp) -->
+    <section class="seccion seccion-alt" id="preguntas" data-evento="vio_preguntas">
+      <div class="envoltura">
+        <div class="cabeza">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>Lo que más nos preguntan sobre HIFU</h2>
+        </div>
+        <div class="faq">
+          <details><summary>Tengo un HIFU 12D (o 7D, 22D, 25D, Liposonix). ¿Me sirve?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Sí. La formación compara 7D, 12D MAX, 12D PRO 360, 22D, 25D y Liposonix, y te muestra qué cambia en cada uno. Si tu equipo es de otro modelo, cambian la pantalla y los cartuchos; el criterio para elegir la capa, la profundidad y los disparos es el mismo.</p></div></details>
+          <details><summary>¿Qué cartucho uso en cada zona y cuántos disparos hago?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Es lo que más trabajas: transductores y profundidades en el módulo 1; distribución de disparos, parámetros paso a paso y mapeo del rostro con la Regla de División en el módulo 2. La idea es que lo decidas según el paciente y no con una tabla fija.</p></div></details>
+          <details><summary>¿Es solo facial o también corporal?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Las dos. El módulo 4 es abordaje corporal con Liposonix, con demarcación, protocolo paso a paso, demostración y contraindicaciones. En la actualización 25D también ves la aplicación corporal.</p></div></details>
+          <details><summary>¿Muestran la práctica con una modelo o es todo teoría?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Hay práctica en cabina: demarcación y aplicación, una sesión completa de rostro y una demostración corporal, además de casos con antes y después.</p></div></details>
+          <details><summary>Nunca usé un HIFU. ¿Puedo empezar por acá?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Sí. Arranca por qué logra realmente el HIFU, los transductores, las indicaciones y la seguridad, y de ahí avanza hasta la sesión completa.</p></div></details>
+          <details><summary>Tengo un paciente esta semana. ¿Llego a prepararme?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Las clases están grabadas y entras apenas se confirma tu pago. Los módulos 1 y 2 (5 h 17 min) te dan lo primero que necesitas: seguridad, transductores, demarcación y la sesión completa. El resto lo sigues a tu ritmo.</p></div></details>
+          <details><summary>Soy cosmiatra o esteticista. ¿Puedo trabajar con HIFU?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Puedes hacer la formación y recibes tu certificado digital de Coach Estético al completarla. Quién puede usar el equipo depende de las normas de tu país: consúltalas antes de ofrecerlo, porque el certificado acredita lo que estudiaste y no reemplaza una habilitación.</p></div></details>
+          <details><summary>¿Cuánto tiempo tengo acceso? ¿Quién responde mis dudas?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>El acceso es ilimitado: las clases están grabadas y las ves cuantas veces quieras, en la app de Hotmart o en la computadora. La formación empieza con una guía que te explica cómo enviar tus dudas de cada clase.</p></div></details>
+          <details><summary>¿Cómo pago desde mi país? ¿Puedo pagar en cuotas?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><div data-medio="hotmart"><p>Pagas en Hotmart, en la moneda de tu país: con tarjeta, PayPal y los medios locales que haya disponibles. Antes de pagar ves el total y, si tu tarjeta lo permite, las cuotas.</p></div></div></details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Cierre -->
+    <section class="cierre" id="cierre" data-evento="llego_al_final">
+      <div class="envoltura">
+        <span class="eyebrow" style="color:var(--acento-claro)">No es el aparato, es la técnica</span>
+        <h2 style="margin-top:12px">Tu próxima sesión de HIFU puede empezar a dar otros resultados</h2>
+        <p>Ya viste qué pasa cuando se dispara por rutina. En Anatomía del HIFU aprendes a decidir con criterio en cada paciente.</p>
+        <a class="boton boton-grande" data-pago="cierre" href="#">Quiero empezar ya <svg class="i"><use href="#flecha"/></svg></a>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">© Coach Estético<span data-medio="hotmart"> · Pagos procesados por Hotmart</span></footer>
+
+  <!-- Barra fija con el precio -->
+  <div class="barra-fija" id="barra-fija">
+    <div class="envoltura">
+      <div class="barra-fija-texto"><b>Anatomía del HIFU</b><span id="barra-precio"></span></div>
+      <a class="boton" data-pago="barra fija" href="#">Empezar ya</a>
+    </div>
+  </div>
+
+  <script src="../../hifu/config.js?v=4"></script>
+  <script>CONFIG.variante = "afiliados";</script>
+  <script src="../../assets/js/precios.js?v=4"></script>
+  <script src="../../assets/js/compras.js?v=4"></script>
+  <script src="../../assets/js/vsl.js?v=4"></script>
+</body>
+</html>

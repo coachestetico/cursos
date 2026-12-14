@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lifetime: todo Coach Estético, para siempre</title>
+  <meta name="description" content="Un solo pago y accedes de por vida a todo el catálogo de Coach Estético: diplomados, formaciones, masterclasses y todo lo que lancemos.">
+  <meta property="og:title" content="Todo para tu carrera, con una sola decisión">
+  <meta property="og:description" content="Membresía Lifetime de Coach Estético: un solo pago, todo el catálogo, para siempre.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#100b0a">
+  <link rel="icon" href="../assets/img/logo-coach.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/vsl.css?v=4">
+  <style>:root { --acento: #8f6a26; --acento-claro: #f0cf92; --acento-suave: #f8efdd; }</style>
+</head>
+<body>
+  <!-- Íconos (van dentro de la página para que se vean también abriendo el archivo directo) -->
+  <svg class="sprite" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M8 5.6v12.8a.8.8 0 0 0 1.2.7l10.3-6.4a.8.8 0 0 0 0-1.4L9.2 4.9A.8.8 0 0 0 8 5.6z"/></symbol>
+    <symbol id="pausa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></symbol>
+    <symbol id="candado" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="capas" viewBox="0 0 24 24"><path d="m12 3 9.5 4.8L12 12.6 2.5 7.8z"/><path d="m2.5 12.2 9.5 4.8 9.5-4.8"/><path d="m2.5 16.4 9.5 4.8 9.5-4.8"/></symbol>
+    <symbol id="video" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2.5"/><path d="M8 21h8M12 17v4"/><path d="m10.2 8 4.6 2.5-4.6 2.5z"/></symbol>
+    <symbol id="certificado" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M15.6 13.8 17 22l-5-2.8L7 22l1.4-8.2"/><path d="m9.7 9 1.6 1.6L14.4 7.5"/></symbol>
+    <symbol id="escudo" viewBox="0 0 24 24"><path d="M12 22s8-3.8 8-10V5.2L12 2 4 5.2V12c0 6.2 8 10 8 10z"/><path d="m8.8 12 2.2 2.2 4.4-4.4"/></symbol>
+    <symbol id="abajo" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="flecha" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="mudo" viewBox="0 0 24 24"><path d="M11 5 6.5 9H3v6h3.5l4.5 4z"/><path d="m22 9-6 6M16 9l6 6"/></symbol>
+    <symbol id="pdf" viewBox="0 0 24 24"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5"/><path d="M8.5 13h7M8.5 17h5"/></symbol>
+    <symbol id="infinito" viewBox="0 0 24 24"><path d="M12 12c-2-2.7-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.3 6-4zm0 0c2 2.7 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.3-6 4z"/></symbol>
+    <symbol id="diana" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.6"/></symbol>
+    <symbol id="ajustes" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1.5 14h5M9.5 8h5M17.5 16h5"/></symbol>
+    <symbol id="persona" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="mapa" viewBox="0 0 24 24"><path d="m3 6.5 6-3 6 3 6-3v14l-6 3-6-3-6 3z"/><path d="M9 3.5v14M15 6.5v14"/></symbol>
+    <symbol id="sube" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol>
+    <symbol id="alerta" viewBox="0 0 24 24"><path d="M10.3 3.9 2.4 17.5A2 2 0 0 0 4.1 20.5h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4.5M12 17h.01"/></symbol>
+    <symbol id="gota" viewBox="0 0 24 24"><path d="M12 2.8s7 7 7 12.2a7 7 0 0 1-14 0C5 9.8 12 2.8 12 2.8z"/></symbol>
+    <symbol id="frasco" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6.2L4.6 18.4A1.8 1.8 0 0 0 6.2 21h11.6a1.8 1.8 0 0 0 1.6-2.6L14 9.2V3"/><path d="M7.2 15h9.6"/></symbol>
+    <symbol id="brillo" viewBox="0 0 24 24"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16.5v4M17 18.5h4"/></symbol>
+    <symbol id="puntos" viewBox="0 0 24 24"><circle cx="6" cy="6" r="1.4"/><circle cx="12" cy="6" r="1.4"/><circle cx="18" cy="6" r="1.4"/><circle cx="6" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="18" cy="12" r="1.4"/><circle cx="6" cy="18" r="1.4"/><circle cx="12" cy="18" r="1.4"/><circle cx="18" cy="18" r="1.4"/></symbol>
+    <symbol id="tarjeta" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-4.8A8.4 8.4 0 1 1 20.5 11.6z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A9.9 9.9 0 1 0 12 2zm0 18.1a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.1zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></symbol>
+  </svg>
+
+  <!-- ===================== ARRIBA: título y video ===================== -->
+  <header class="arriba">
+    <div class="barra-marca">
+      <img src="../assets/img/logo-coach.png" alt="Coach Estético">
+      <span>Membresía Lifetime</span>
+    </div>
+    <div class="arriba-texto">
+      <span class="pildora"><span class="punto"></span>Video de 11 minutos</span>
+      <h1>Todo para tu carrera, <em>con una sola decisión.</em></h1>
+      <p class="bajada">Mira este video antes de comprar tu próximo curso: por qué un curso aislado nunca alcanza y cómo tenerlo todo, para siempre.</p>
+    </div>
+
+    <div class="video-caja">
+      <div class="video">
+        <div id="reproductor"></div>
+        <button class="video-capa" id="capa-video" type="button" aria-label="Pausar o seguir" hidden></button>
+        <div class="icono-pausa" id="icono-pausa" hidden><span><svg class="i"><use href="#play"/></svg></span></div>
+        <button class="sonido" id="sonido" type="button" hidden><svg class="i"><use href="#mudo"/></svg>Toca para activar el sonido</button>
+        <button class="portada" id="portada" type="button">
+          <img class="portada-tapa" src="../assets/img/lifetime/tapa.webp" alt="" width="900" height="900" style="object-position:50% 42%">
+          <span class="boton-play"><svg class="i"><use href="#play"/></svg></span>
+          <span class="portada-etiqueta" id="portada-etiqueta">Ver el video</span>
+          <span class="portada-titulo">Todo Coach Estético en tus manos, de por vida</span>
+          <span class="portada-quien">Dianela Draganov · CEO de Coach Estético</span>
+          <span class="portada-duracion" id="portada-duracion" hidden><svg class="i"><use href="#reloj"/></svg><span id="portada-duracion-texto"></span></span>
+        </button>
+      </div>
+      <div class="video-pie" id="video-pie" hidden>
+        <div class="progreso"><div id="progreso-barra"></div></div>
+        <div class="velocidad" aria-label="Velocidad">
+          <button type="button" data-vel="1" aria-pressed="true">1x</button>
+          <button type="button" data-vel="1.25" aria-pressed="false">1.25x</button>
+          <button type="button" data-vel="1.5" aria-pressed="false">1.5x</button>
+        </div>
+      </div>
+      <div class="aviso-video" id="aviso-video" hidden>¿El video no carga? <button class="link" id="aviso-video-boton" type="button">Toca acá para recargar</button>. Igual, abajo ya puedes ver la propuesta.</div>
+    </div>
+
+    <p class="bloqueado" id="bloqueado"><svg class="i"><use href="#candado"/></svg>Mira el video: antes de que termine se habilita la propuesta.</p>
+  </header>
+
+  <!-- ===================== LA PROPUESTA (se abre con el video) ===================== -->
+  <main id="oferta" hidden>
+
+    <section class="puente" id="puente" data-evento="vio_puente">
+      <div class="envoltura">
+        <span class="eyebrow">El siguiente paso</span>
+        <h2>Deja de comprar curso por curso: entra a todo Coach Estético y quédate para siempre</h2>
+        <p>Con <b>Lifetime</b> pagas una sola vez y accedes al catálogo completo, a las actualizaciones y a cada formación nueva que lancemos, sin volver a pagar.</p>
+        <a class="boton boton-grande" href="#precio" data-ir-precio="puente">Quiero empezar ya <svg class="i"><use href="#flecha"/></svg></a>
+        <div class="micro">
+          <span><svg class="i"><use href="#check"/></svg>Un solo pago</span>
+          <span><svg class="i"><use href="#infinito"/></svg>Acceso de por vida</span>
+          <span><svg class="i"><use href="#escudo"/></svg>Garantía de 7 días</span>
+        </div>
+        <div class="numeros">
+          <div><b>+60</b><span>formaciones incluidas</span></div>
+          <div><b>5</b><span>diplomados</span></div>
+          <div><b>+6.500</b><span>alumnas formadas</span></div>
+          <div><b>1</b><span>solo pago</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lo que vas a poder hacer -->
+    <section class="seccion" data-evento="vio_logros">
+      <div class="envoltura">
+        <div class="cabeza">
+          <span class="eyebrow">Lo que cambia</span>
+          <h2>Una vez adentro, no vuelves a pagar por formarte</h2>
+          <p>Ni renovaciones ni cuotas de mantenimiento: entras hoy y sigues entrando dentro de diez años.</p>
+        </div>
+        <div class="logros">
+          <article class="logro">
+            <div class="logro-icono"><svg class="i"><use href="#capas"/></svg></div>
+            <h3>Todo el catálogo, hoy</h3>
+            <p>Diplomados, formaciones premium, cursos esenciales y express, masterclasses y clases bonus.</p>
+          </article>
+          <article class="logro">
+            <div class="logro-icono"><svg class="i"><use href="#brillo"/></svg></div>
+            <h3>Todo lo que viene</h3>
+            <p>Cada lanzamiento y cada actualización se suma a tu cuenta sin costo.</p>
+          </article>
+          <article class="logro">
+            <div class="logro-icono"><svg class="i"><use href="#video"/></svg></div>
+            <h3>Clases en vivo y mentorías</h3>
+            <p>Encuentros durante todo el año para resolver dudas y ver casos.</p>
+          </article>
+          <article class="logro">
+            <div class="logro-icono"><svg class="i"><use href="#chat"/></svg></div>
+            <h3>Un tutor que responde al instante</h3>
+            <p>El tutor virtual conoce todo Coach Estético y te contesta a cualquier hora.</p>
+          </article>
+          <article class="logro">
+            <div class="logro-icono"><svg class="i"><use href="#certificado"/></svg></div>
+            <h3>Material y certificados</h3>
+            <p>Fichas, consentimientos, manuales y un certificado por cada curso que completes.</p>
+          </article>
+          <article class="logro">
+            <div class="logro-icono"><svg class="i"><use href="#persona"/></svg></div>
+            <h3>Comunidad y Embajadores</h3>
+            <p>Grupo privado de miembros y un programa para ganar dinero recomendando los cursos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo completo -->
+    <section class="seccion temario" id="temario" data-evento="vio_catalogo">
+      <div class="envoltura">
+        <div class="cabeza">
+          <span class="eyebrow">Catálogo completo</span>
+          <h2>Esto es lo que te llevas con un solo pago</h2>
+          <p>Toca una categoría para ver todo lo que incluye.</p>
+        </div>
+        <div class="temario-resumen">
+          <span class="etiqueta"><svg class="i"><use href="#capas"/></svg>+60 formaciones</span>
+          <span class="etiqueta"><svg class="i"><use href="#certificado"/></svg>Certificado por curso</span>
+          <span class="etiqueta"><svg class="i"><use href="#pdf"/></svg>Material descargable</span>
+          <span class="etiqueta"><svg class="i"><use href="#infinito"/></svg>Para siempre</span>
+        </div>
+        <div class="modulos">
+          <details class="modulo">
+            <summary>
+              <span class="modulo-num">01</span>
+              <span class="modulo-titulo"><b>Diplomados</b><span>5 programas internacionales</span></span>
+              <span class="modulo-pie"><span class="modulo-ver">Ver contenido<svg class="i"><use href="#abajo"/></svg></span></span>
+            </summary>
+            <ul>
+              <li>Diplomado Internacional en Peeling Químico</li>
+              <li>Diplomado Internacional en Aparatología</li>
+              <li>Diplomado Internacional en Dermatocosmiatría</li>
+              <li>Diplomado Dermatocosmiatría Internacional · Edición 2026</li>
+              <li>Diplomado Internacional Crecimiento para Emprendedores Estéticos</li>
+            </ul>
+          </details>
+          <details class="modulo">
+            <summary>
+              <span class="modulo-num">02</span>
+              <span class="modulo-titulo"><b>Premium</b><span>11 formaciones intensivas</span></span>
+              <span class="modulo-pie"><span class="modulo-ver">Ver contenido<svg class="i"><use href="#abajo"/></svg></span></span>
+            </summary>
+            <ul>
+              <li>Acné Expert Training</li>
+              <li>Melanosis Expert Training</li>
+              <li>Envejecimiento Expert Training</li>
+              <li>Formación Profesional en Peeling Químico</li>
+              <li>Actualización de Anatomía del HIFU</li>
+              <li>Actualización de Microneedling PRO</li>
+              <li>Actualización de Especialización en Cosmiatría</li>
+              <li>Formación en Cosmetología</li>
+              <li>Master Training en Diagnóstico Estético Facial</li>
+              <li>Consultor(a) Skin Care</li>
+              <li>Formación Método Nutriskin</li>
+            </ul>
+          </details>
+          <details class="modulo">
+            <summary>
+              <span class="modulo-num">03</span>
+              <span class="modulo-titulo"><b>Esenciales</b><span>14 cursos de técnica</span></span>
+              <span class="modulo-pie"><span class="modulo-ver">Ver contenido<svg class="i"><use href="#abajo"/></svg></span></span>
+            </summary>
+            <ul>
+              <li>Limpiezas Faciales</li>
+              <li>Hidrafacial</li>
+              <li>Radiofrecuencias</li>
+              <li>Plasma Pen</li>
+              <li>Electroestética Facial</li>
+              <li>Tecnologías Corporales</li>
+              <li>Abordaje Inteligente Estrías</li>
+              <li>Acné Activo con Dermapen</li>
+              <li>Perfeccionamiento en Dermapen</li>
+              <li>Actualización en Despigmentación</li>
+              <li>Actualización en Peeling Químico y Ácidos</li>
+              <li>Quimioexfoliación PRO</li>
+              <li>Lámpara de Wood PRO</li>
+              <li>Tratamientos Domiciliares</li>
+            </ul>
+          </details>
+          <details class="modulo">
+            <summary>
+              <span class="modulo-num">04</span>
+              <span class="modulo-titulo"><b>Express</b><span>9 cursos cortos y prácticos</span></span>
+              <span class="modulo-pie"><span class="modulo-ver">Ver contenido<svg class="i"><use href="#abajo"/></svg></span></span>
+            </summary>
+            <ul>
+              <li>Altafrecuencia</li>
+              <li>Dermaplaning</li>
+              <li>Fototerapia LED</li>
+              <li>Hidrafacial en Acné Inflamatorio</li>
+              <li>IPL · Luz Pulsada Intensa</li>
+              <li>Microdermoabrasión</li>
+              <li>Microneedling en Cuero Cabelludo</li>
+              <li>Peeling Ultrasónico</li>
+              <li>Ultrasonido 3 MHz</li>
+            </ul>
+          </details>
+          <details class="modulo">
+            <summary>
+              <span class="modulo-num">05</span>
+              <span class="modulo-titulo"><b>Masterclasses</b><span>10 sesiones especializadas</span></span>
+              <span class="modulo-pie"><span class="modulo-ver">Ver contenido<svg class="i"><use href="#abajo"/></svg></span></span>
+            </summary>
+            <ul>
+              <li>Inmersión en Secuelas Post Acné</li>
+              <li>Manejo de la Pigmentación con Peeling Químico</li>
+              <li>Rosácea y Acné</li>
+              <li>Rebrote Acneico</li>
+              <li>Principios Activos con Dermapen</li>
+              <li>Protocolos en Fototipos Altos</li>
+              <li>Química Cosmética</li>
+              <li>Reestructuración en Pieles</li>
+              <li>Diagnóstico 0 · Pre Peeling</li>
+              <li>Técnicas de Aplicación del Peeling Químico + Ácido Glicólico</li>
+            </ul>
+          </details>
+          <details class="modulo">
+            <summary>
+              <span class="modulo-num">06</span>
+              <span class="modulo-titulo"><b>Clases bonus</b><span>20 clases extra</span></span>
+              <span class="modulo-pie"><span class="modulo-ver">Ver contenido<svg class="i"><use href="#abajo"/></svg></span></span>
+            </summary>
+            <ul>
+              <li>ABC del Peeling Químico y Domina Top 7 Ácidos</li>
+              <li>Control Total de Acné Activo y Complicaciones Acneicas</li>
+              <li>Estrategias de planificación en casos de acné y de manchas</li>
+              <li>Estrategia Ortomolecular para Acné y Rosácea</li>
+              <li>Lectura de Resultados Hormonales y Laboratorio</li>
+              <li>Mapeo Facial para Acné y Melanosis</li>
+              <li>Soluciones para Cicatrices Post Acné</li>
+              <li>Técnicas despigmentantes, lumínicas, en aparatología y en rejuvenecimiento</li>
+              <li>Y más clases de biotipo graso, nasogenianos y esteticismo facial</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resultados y testimonios -->
+    <section class="seccion seccion-alt" id="resultados" data-evento="vio_casos">
+      <div class="envoltura">
+        <div class="cabeza">
+          <span class="eyebrow">Testimonios</span>
+          <h2>Lo que dicen quienes ya lo tienen</h2>
+          <p>Miembros Lifetime y resultados que nos compartieron alumnas.</p>
+        </div>
+        <div class="carrusel" data-carrusel>
+          <div class="carrusel-pista">
+            <blockquote class="tarjeta tarjeta-cita"><p>“Me costó mucho tomar la decisión de adquirir el Lifetime, pero hoy lo único que lamento es no haberlo hecho mucho antes. Ha sido una de las mejores inversiones para mi negocio.”</p><footer><span class="cita-ini">D</span><span><b>Denisse</b>miembro Lifetime</span></footer></blockquote>
+            <figure class="tarjeta tarjeta-foto"><img src="../assets/img/hifu/alumna-1.jpg" alt="Antes y después: hifu · al mes de la sesión" width="643" height="640" loading="lazy"><figcaption><span class="sello">Resultado de alumna</span>HIFU · al mes de la sesión</figcaption></figure>
+            <blockquote class="tarjeta tarjeta-cita"><p>“Hace 25 años que trabajo en estética y realmente me encanta todo lo que nos ofrece Coach Estético. Están llevando nuestra profesión a otro nivel.”</p><footer><span class="cita-ini"><svg class="i"><use href="#persona"/></svg></span><span><b>Alumna</b>miembro Lifetime</span></footer></blockquote>
+            <figure class="tarjeta tarjeta-foto"><img src="../assets/img/microneedling/alumna-1.jpg" alt="Antes y después: dermapen · en una sola sesión" width="640" height="640" loading="lazy"><figcaption><span class="sello">Resultado de alumna</span>Dermapen · en una sola sesión</figcaption></figure>
+            <blockquote class="tarjeta tarjeta-cita"><p>“Estoy tranquila de que mis clases están seguras y que voy estudiando a mi ritmo. Las clases son de una calidad excelente.”</p><footer><span class="cita-ini">J</span><span><b>Jackeline</b>miembro Lifetime</span></footer></blockquote>
+            <figure class="tarjeta tarjeta-foto"><img src="../assets/img/peeling/alumna-2.jpg" alt="Antes y después: contorno de ojos" width="498" height="640" loading="lazy"><figcaption><span class="sello">Resultado de alumna</span>Contorno de ojos</figcaption></figure>
+            <blockquote class="tarjeta tarjeta-cita"><p>“El Lifetime de Coach Estético ha sido la mejor inversión para mi negocio. Vale la pena cada céntimo.”</p><footer><span class="cita-ini"><svg class="i"><use href="#persona"/></svg></span><span><b>Alumna</b>miembro Lifetime</span></footer></blockquote>
+            <figure class="tarjeta tarjeta-foto"><img src="../assets/img/peeling/caso-6.jpg" alt="Antes y después: programa de reestructuración de piel" width="640" height="640" loading="lazy"><figcaption><span class="sello">Caso de cabina</span>Programa de reestructuración de piel</figcaption></figure>
+            <blockquote class="tarjeta tarjeta-cita"><p>“Aunque voy súper atrasada, sé que tengo allí todas las herramientas para ponerme al día.”</p><footer><span class="cita-ini"><svg class="i"><use href="#persona"/></svg></span><span><b>Alumna</b>miembro Lifetime</span></footer></blockquote>
+          </div>
+          <button class="carrusel-flecha atras" type="button" data-mover="-1" aria-label="Ver anteriores"><svg class="i"><use href="#flecha"/></svg></button>
+          <button class="carrusel-flecha" type="button" data-mover="1" aria-label="Ver más"><svg class="i"><use href="#flecha"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Precio -->
+    <section class="seccion" id="precio" data-evento="vio_precio">
+      <div class="envoltura precio-grilla">
+        <div class="precio-caja">
+          <div class="precio-arriba">
+            <span class="eyebrow" style="color:var(--acento-claro)">Tu membresía</span>
+            <h3>Lifetime: todo Coach Estético, para siempre</h3>
+          </div>
+          <ul class="precio-incluye">
+            <li><svg class="i"><use href="#video"/></svg><span>Más de 60 formaciones en video<small>Diplomados, premium, esenciales, express, masterclasses y bonus</small></span></li>
+            <li><svg class="i"><use href="#brillo"/></svg><span>Todos los lanzamientos que vienen<small>Se suman a tu cuenta sin volver a pagar</small></span></li>
+            <li><svg class="i"><use href="#persona"/></svg><span>Clases en vivo, mentorías y comunidad privada</span></li>
+            <li><svg class="i"><use href="#chat"/></svg><span>Tutor virtual las 24 horas</span></li>
+            <li><svg class="i"><use href="#certificado"/></svg><span>Material descargable y certificado por cada curso</span></li>
+            <li><svg class="i"><use href="#infinito"/></svg><span>Acceso de por vida<small>Sin suscripción ni renovaciones</small></span></li>
+          </ul>
+          <div class="precio-numero">
+            <div class="precio-lista" id="precio-lista" hidden>Antes <s></s><span class="precio-baja" id="precio-baja" hidden></span></div>
+            <div class="precio-valor"><small id="precio-moneda">USD</small><b id="precio-valor">1.228</b></div>
+            <div class="precio-detalle" id="precio-detalle"></div>
+            <div class="precio-nota" id="precio-nota" hidden></div>
+            <div class="hasta" id="hasta" hidden><svg class="i"><use href="#reloj"/></svg><span id="hasta-texto"></span></div>
+          </div>
+          <div class="precio-botones">
+            <a class="boton boton-grande" data-pago="caja de precio" href="#">Quiero empezar ya <svg class="i"><use href="#flecha"/></svg></a>
+          </div>
+          <p class="medios" data-medio="hotmart"><svg class="i"><use href="#tarjeta"/></svg>Tarjeta (en cuotas, según tu país), PayPal y medios locales, por Hotmart.</p>
+          <p class="medios" data-medio="mercadopago" hidden><svg class="i"><use href="#tarjeta"/></svg>Por Mercado Pago: 12 cuotas sin interés con tu tarjeta.</p>
+          <p class="medios" data-medio="whatsapp" hidden><svg class="i"><use href="#chat"/></svg>Le escribes a Matteo por WhatsApp y te dice cómo pagar desde Venezuela.</p>
+          <p class="tu-pais"><label for="pais">Precio para</label> <select id="pais"></select></p>
+          <p class="otra-forma" data-medio="hotmart">¿Pagas en bolívares o por transferencia? <a class="link" data-wsp="bolivares" data-lugar="caja de precio" href="#">Escríbele a Matteo</a></p>
+          <div class="garantia">
+            <div class="garantia-sello"><div><b>7</b><span>días</span></div></div>
+            <p><b>Garantía de 7 días.</b> Si entras y sientes que no es para ti, <span data-medio="hotmart">pides el reembolso desde Hotmart</span><span data-medio="mercadopago whatsapp" hidden>nos escribes</span> dentro de los 7 días y te devuelven el 100%.</p>
+          </div>
+        </div>
+        <aside class="precio-lado">
+          <img class="precio-tapa" src="../assets/img/lifetime/tapa.webp" alt="Membresía Lifetime de Coach Estético" width="900" height="900" loading="lazy" style="object-position:50% 42%">
+          <div class="certificado sin-foto" data-evento="vio_certificado">
+            <div class="certificado-texto">
+              <b><svg class="i"><use href="#sube"/></svg>Si compraras el catálogo curso por curso</b>
+              <p data-medio="hotmart whatsapp">Pagarías USD 5.505. Con Lifetime, cada formación te sale alrededor de USD 20, y todo lo nuevo entra sin costo.</p><p data-medio="mercadopago" hidden>Pagarías $ 8.786.000. Con Lifetime, cada formación te sale alrededor de $ 32.000, y todo lo nuevo entra sin costo.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes (las que más llegan por WhatsApp) -->
+    <section class="seccion seccion-alt" id="preguntas" data-evento="vio_preguntas">
+      <div class="envoltura">
+        <div class="cabeza">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>Lo que más nos preguntan sobre Lifetime</h2>
+        </div>
+        <div class="faq">
+          <details><summary>¿Es un pago único o tengo que renovar cada año?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Es un solo pago. No hay renovación anual ni cuota de mantenimiento: el acceso es tuyo de por vida.</p></div></details>
+          <details><summary>¿Lo que lancen después también está incluido?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Sí. Cada formación nueva que produzca Coach Estético y cada actualización se suman a tu cuenta sin costo extra.</p></div></details>
+          <details><summary>¿Incluye los diplomados?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Sí, los cinco: Peeling Químico, Aparatología, las dos ediciones de Dermatocosmiatría y Crecimiento para Emprendedores Estéticos. El detalle está más arriba, en el catálogo.</p></div></details>
+          <details><summary>¿En qué se diferencia de LIFE+?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>En el tiempo. Con LIFE+ entras durante 2 o 3 meses; con Lifetime te quedas para siempre.</p></div></details>
+          <details><summary>¿Puedo pagarlo en cuotas?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><div data-medio="hotmart"><p>Depende de tu tarjeta y de tu país. Hotmart te muestra cuántas cuotas hay y si tienen interés antes de que pagues.</p></div><div data-medio="mercadopago" hidden><p>Sí: 12 cuotas sin interés con tarjeta, por Mercado Pago. Cuando terminas, le envías el comprobante a Matteo y te activa el acceso.</p></div><div data-medio="whatsapp" hidden><p>Toca “Quiero empezar ya” y le escribes a Matteo por WhatsApp: te cuenta cómo pagarlo desde Venezuela.</p></div></div></details>
+          <details><summary>Ya compré cursos de Coach Estético. ¿Me los reconocen?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Antes de pagar, <a class="link" data-wsp="dudas" data-lugar="preguntas" href="#">escríbele a Matteo</a> con el correo de tus compras: revisa qué tienes y te dice qué valor te corresponde.</p></div></details>
+          <details><summary>Son muchos cursos. ¿Por dónde empiezo?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Por lo que necesitas hoy en cabina. No tienes que verlo todo ni seguir un orden: si mañana tienes un caso de acné, empiezas por acné. Como el acceso es de por vida, no hay apuro.</p></div></details>
+          <details><summary>¿Dan certificado? ¿Necesito un título?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Recibes un certificado digital por cada curso que completes. Acredita lo que estudiaste y no reemplaza una habilitación: qué tratamientos puedes hacer depende de las normas de tu país.</p></div></details>
+          <details><summary>¿Es online o presencial? ¿Cuándo tengo el acceso?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Es 100 % online. Después de pagar te llega el acceso al correo y entras desde la app o la web de Hotmart, en el celular o la computadora, a la hora que quieras.</p></div></details>
+          <details><summary>¿Qué no incluye?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Los eventos presenciales y las formaciones de terceros invitados que no son parte del catálogo de Coach Estético.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cierre -->
+    <section class="cierre" id="cierre" data-evento="llego_al_final">
+      <div class="envoltura">
+        <span class="eyebrow" style="color:var(--acento-claro)">Un solo pago</span>
+        <h2 style="margin-top:12px">Todo Coach Estético en tus manos, de por vida</h2>
+        <p>Todo lo que existe hoy y todo lo que venga. Entras una vez y te quedas para siempre.</p>
+        <a class="boton boton-grande" data-pago="cierre" href="#">Quiero empezar ya <svg class="i"><use href="#flecha"/></svg></a>
+        <p class="cierre-wsp">¿Tienes dudas? <a class="link" data-wsp="dudas" data-lugar="cierre" href="#">Escríbele a Matteo por WhatsApp</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">© Coach Estético<span data-medio="hotmart"> · Pagos procesados por Hotmart</span></footer>
+
+  <!-- Barra fija con el precio -->
+  <div class="barra-fija" id="barra-fija">
+    <div class="envoltura">
+      <div class="barra-fija-texto"><b>Lifetime</b><span id="barra-precio"></span></div>
+      <a class="boton" data-pago="barra fija" href="#">Empezar ya</a>
+    </div>
+  </div>
+  <a class="wsp-flotante" id="wsp-flotante" data-wsp="dudas" data-lugar="botón flotante" href="#" aria-label="Escribir a Matteo por WhatsApp" hidden><svg class="i"><use href="#whatsapp"/></svg></a>
+
+  <script src="config.js?v=4"></script>
+  <script src="../assets/js/origen.js?v=4"></script>
+  <script src="../assets/js/precios.js?v=4"></script>
+  <script src="../assets/js/compras.js?v=4"></script>
+  <script src="../assets/js/vsl.js?v=4"></script>
+</body>
+</html>
