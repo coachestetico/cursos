@@ -26,6 +26,10 @@
   const leer = k => { try { return JSON.parse(localStorage.getItem(k)) || null; } catch (e) { return null; } };
   const escribir = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* sin almacenamiento */ } };
   const estado = Object.assign({ primera: Date.now(), visitas: 0, segundo: 0, max: 0, hitos: [] }, leer(CLAVE));
+  /* Si se cambió el video, lo que había visto del anterior no cuenta (CONFIG.video.anterior = el id que estaba antes) */
+  const VIDEO = CONFIG.video.youtube;
+  if ((estado.video || CONFIG.video.anterior || VIDEO) !== VIDEO) Object.assign(estado, { segundo: 0, max: 0, hitos: [], completo: false, empezo: false });
+  estado.video = VIDEO;
   estado.visitas += 1;
   const guardar = () => escribir(CLAVE, estado);
   guardar();
@@ -369,6 +373,30 @@
   }
   function segundoDeOferta() { return V.ofertaSegundo || (V.ofertaAntes && duracion ? Math.max(0, duracion - V.ofertaAntes) : 0); }
 
+  /* Cuenta regresiva debajo del video: cuánto falta para que se abra la oferta y, después, para que termine la clase.
+     Descuenta tiempo real: a 1.5x corre más rápido y en pausa se detiene. */
+  const contador = document.createElement("div");
+  contador.className = "contador";
+  contador.hidden = true;
+  contador.innerHTML = '<span class="contador-texto"></span><b class="contador-reloj" role="timer"></b><small>Quédate en la página: aparece aquí abajo y la clase sigue.</small>';
+  $("video-pie").after(contador);
+  function reloj(s) {
+    const r = Math.max(0, Math.ceil(s));
+    return `${Math.floor(r / 60)}:${String(r % 60).padStart(2, "0")}`;
+  }
+  function contar() {
+    if (!listo || !quierePlay || !duracion) return;
+    const t = reproductor.getCurrentTime() || 0;
+    if (V.hastaSegundo && t >= duracion && !terminado && reproductor.getPlayerState() === YT.PlayerState.PLAYING) { reproductor.pauseVideo(); terminar(); }
+    const abierta = !$("oferta").hidden;
+    const meta = abierta ? duracion : segundoDeOferta() || duracion;
+    contador.hidden = terminado;
+    contador.classList.toggle("abierta", abierta);
+    contador.querySelector(".contador-texto").textContent = abierta ? "La clase termina en" : "La oferta se abre en";
+    contador.querySelector(".contador-reloj").textContent = reloj((meta - t) / (reproductor.getPlaybackRate() || 1));
+  }
+  setInterval(contar, 250);
+
   function cargarYoutube() {
     window.onYouTubeIframeAPIReady = () => {
       reproductor = new YT.Player("reproductor", {
@@ -472,7 +500,6 @@
     const p = porcentaje();
     HITOS.forEach(h => { if (p >= h && !hitos.has(h)) { hitos.add(h); evento("progreso", { hito: h }); } });
     if (segundoDeOferta() && t >= segundoDeOferta()) abrirOferta("por el video");
-    if (V.hastaSegundo && duracion && t >= duracion && reproductor.getPlayerState() === YT.PlayerState.PLAYING) { reproductor.pauseVideo(); terminar(); }
     if (Date.now() - ultimoGuardado > 4000) {
       Object.assign(estado, { segundo: Math.floor(t), max: Math.floor(maxVisto), hitos: [...hitos] });
       ultimoGuardado = Date.now();

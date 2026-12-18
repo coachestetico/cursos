@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/vsl.css?v=6">
+  <link rel="stylesheet" href="../assets/css/vsl.css?v=7">
   <style>:root { --acento: #2f5fd0; --acento-claro: #9ab8ff; --acento-suave: #e8eefb; }</style>
 </head>
 <body>
@@ -84,7 +84,6 @@
         </div>
       </div>
       <div class="aviso-video" id="aviso-video" hidden>¿El video no carga? <button class="link" id="aviso-video-boton" type="button">Toca acá para recargar</button>. Igual, abajo ya puedes ver la propuesta.</div>
-      <div class="hueco falta" style="margin-top:14px;min-height:0">Falta: id de YouTube del video editado por Fran y su portada <small>(se cargan en hifu/config.js → video)</small></div>
     </div>
 
   </header>
@@ -320,7 +319,9 @@
           <!-- propia --><p class="medios" data-medio="mercadopago" hidden><svg class="i"><use href="#tarjeta"/></svg>Por Mercado Pago: tarjeta, débito o dinero en cuenta.</p>
           <p class="medios" data-medio="whatsapp" hidden><svg class="i"><use href="#chat"/></svg>Le escribes a Matteo por WhatsApp y te dice cómo pagar desde Venezuela.</p><!-- /propia -->
           <p class="tu-pais"><label for="pais">Precio para</label> <select id="pais"></select></p>
-          <!-- propia --><p class="otra-forma" data-medio="hotmart">¿Pagas en bolívares o por transferencia? <a class="link" data-wsp="bolivares" data-lugar="caja de precio" href="#">Escríbele a Matteo</a></p><!-- /propia -->
+          <!-- propia --><p class="otra-forma" data-medio="hotmart">¿Tienes dudas? <a class="link" data-wsp="dudas" data-lugar="caja de precio" href="#">Escríbele a Matteo</a></p>
+          <p class="otra-forma" data-medio="mercadopago" hidden>¿Tienes dudas para pagar en pesos? <a class="link" data-wsp="dudas" data-lugar="caja de precio" href="#">Escríbele a Matteo</a></p>
+          <p class="otra-forma" data-medio="whatsapp" hidden>¿Pagas en bolívares o por transferencia? <a class="link" data-wsp="bolivares" data-lugar="caja de precio" href="#">Escríbele a Matteo</a></p><!-- /propia -->
           <div class="garantia">
             <div class="garantia-sello"><div><b>7</b><span>días</span></div></div>
             <p><b>Garantía de 7 días.</b> Si entras y sientes que no es para ti, <span data-medio="hotmart">pides el reembolso desde Hotmart</span><!-- propia --><span data-medio="mercadopago whatsapp" hidden>nos escribes</span><!-- /propia --> dentro de los 7 días y te devuelven el 100%.</p>
@@ -371,6 +372,24 @@
       </div>
     </section>
 
+    <!-- Quién enseña -->
+    <section class="seccion" id="quien" data-evento="vio_quien">
+      <div class="envoltura quien-grilla">
+        <img class="quien-foto" src="../assets/img/dianela.jpg" alt="Dianela Draganov" width="640" height="640" loading="lazy">
+        <div class="quien-texto">
+          <span class="eyebrow">Quién te enseña</span>
+          <h2>Dianela Draganov, fundadora de Coach Estético</h2>
+          <p>Profesional de la estética y mercadóloga. En 2014 fundó Coach Estético con una misión clara: formar profesionales con ética, coherencia y sentido común.</p>
+          <p>En sus clases no hay recetas para memorizar: hay criterio para decidir qué necesita cada paciente.</p>
+          <div class="quien-datos">
+            <div><b>2014</b><span>año en que nació Coach Estético</span></div>
+            <div><b>+6.500</b><span>alumnas formadas</span></div>
+            <div><b>+20</b><span>países con alumnas</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Cierre -->
     <section class="cierre" id="cierre" data-evento="llego_al_final">
       <div class="envoltura">
@@ -394,10 +413,10 @@
   </div>
   <!-- propia --><a class="wsp-flotante" id="wsp-flotante" data-wsp="dudas" data-lugar="botón flotante" href="#" aria-label="Escribir a Matteo por WhatsApp" hidden><svg class="i"><use href="#whatsapp"/></svg></a><!-- /propia -->
 
-  <script src="config.js?v=6"></script>
-  <script src="../assets/js/origen.js?v=6"></script>
-  <script src="../assets/js/precios.js?v=6"></script>
-  <script src="../assets/js/compras.js?v=6"></script>
-  <script src="../assets/js/vsl.js?v=6"></script>
+  <script src="config.js?v=7"></script>
+  <script src="../assets/js/origen.js?v=7"></script>
+  <script src="../assets/js/precios.js?v=7"></script>
+  <script src="../assets/js/compras.js?v=7"></script>
+  <script src="../assets/js/vsl.js?v=7"></script>
 </body>
 </html>

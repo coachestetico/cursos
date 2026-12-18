@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/vsl.css?v=6">
+  <link rel="stylesheet" href="../assets/css/vsl.css?v=7">
   <style>:root { --acento: #b3141a; --acento-claro: #ff9f8c; --acento-suave: #fdebe7; }</style>
 </head>
 <body>
@@ -56,8 +56,8 @@
     </div>
     <div class="arriba-texto">
       <span class="pildora"><span class="punto"></span>Clase gratuita</span>
-      <h1>¿Por qué acumular cursos <em>no te da resultados en cabina?</em></h1>
-      <p class="bajada">Dianela te muestra cómo formarte para resolver al paciente que atiendes mañana, sin sumar un curso más a la lista.</p>
+      <h1>Un solo paciente puede pedirte cinco conocimientos distintos. <em>¿Compras un curso por cada uno?</em></h1>
+      <p class="bajada">En esta clase vas a ver cómo estudiar hoy lo que necesitas para el paciente que atiendes mañana, sin acumular cursos.</p>
     </div>
 
     <div class="video-caja">
@@ -93,9 +93,10 @@
 
     <section class="puente" id="puente" data-evento="vio_puente">
       <div class="envoltura">
-        <span class="eyebrow">El siguiente paso</span>
+        <span class="eyebrow">Lo que viste en la clase</span>
+        <p class="repaso">Que ningún curso resuelve por sí solo a un paciente: en cada caso se cruzan biotipo, condición, afección, cuidado en casa y estilo de vida. Y que estudiar lo que vas a atender mañana cambia tu práctica.</p>
         <h2>Esta vez no eliges un curso: entras a todos</h2>
-        <p>Con <b>LIFE+</b> abres todo Coach Estético durante 2 o 3 meses: el catálogo completo, lo que lancemos mientras estés adentro y las mentorías en vivo.</p>
+        <p><b>LIFE+</b> reúne en un solo lugar lo que necesitas para tu práctica diaria: todo el catálogo de Coach Estético, las mentorías en vivo y cada lanzamiento nuevo. Pagas una vez y te olvidas por 60 días.</p>
         <a class="boton boton-grande" href="#precio" data-ir-precio="puente">Quiero empezar ya <svg class="i"><use href="#flecha"/></svg></a>
         <div class="micro">
           <span><svg class="i"><use href="#check"/></svg>Acceso inmediato</span>
@@ -104,7 +105,7 @@
         </div>
         <div class="numeros">
           <div><b>+60</b><span>formaciones</span></div>
-          <div><b>2 o 3</b><span>meses de acceso</span></div>
+          <div><b>60 días</b><span>de acceso, o 3 meses si prefieres</span></div>
           <div><b>1</b><span>mentoría en vivo por mes</span></div>
           <div><b>24/7</b><span>en la plataforma</span></div>
         </div>
@@ -326,7 +327,7 @@
           <div class="planes" id="planes" role="radiogroup" aria-label="Elige tu plan"></div>
           <div class="precio-numero">
             <div class="precio-lista" id="precio-lista" hidden>Antes <s></s><span class="precio-baja" id="precio-baja" hidden></span></div>
-            <div class="precio-valor"><small id="precio-moneda">USD</small><b id="precio-valor">159</b></div>
+            <div class="precio-valor"><small id="precio-moneda">USD</small><b id="precio-valor">127</b></div>
             <div class="precio-detalle" id="precio-detalle"></div>
             <div class="precio-nota" id="precio-nota" hidden></div>
             <div class="hasta" id="hasta" hidden><svg class="i"><use href="#reloj"/></svg><span id="hasta-texto"></span></div>
@@ -338,7 +339,9 @@
           <p class="medios" data-medio="mercadopago" hidden><svg class="i"><use href="#tarjeta"/></svg>Por Mercado Pago: tarjeta o dinero en cuenta.</p>
           <p class="medios" data-medio="whatsapp" hidden><svg class="i"><use href="#chat"/></svg>Le escribes a Matteo por WhatsApp y te dice cómo pagar desde Venezuela.</p>
           <p class="tu-pais"><label for="pais">Precio para</label> <select id="pais"></select></p>
-          <p class="otra-forma" data-medio="hotmart">¿Pagas en bolívares o por transferencia? <a class="link" data-wsp="bolivares" data-lugar="caja de precio" href="#">Escríbele a Matteo</a></p>
+          <p class="otra-forma" data-medio="hotmart">¿Tienes dudas? <a class="link" data-wsp="dudas" data-lugar="caja de precio" href="#">Escríbele a Matteo</a></p>
+          <p class="otra-forma" data-medio="mercadopago" hidden>¿Tienes dudas para pagar en pesos? <a class="link" data-wsp="dudas" data-lugar="caja de precio" href="#">Escríbele a Matteo</a></p>
+          <p class="otra-forma" data-medio="whatsapp" hidden>¿Pagas en bolívares o por transferencia? <a class="link" data-wsp="bolivares" data-lugar="caja de precio" href="#">Escríbele a Matteo</a></p>
           <div class="garantia">
             <div class="garantia-sello"><div><b>7</b><span>días</span></div></div>
             <p><b>Garantía de 7 días.</b> Si entras y sientes que no es para ti, <span data-medio="hotmart">pides el reembolso desde Hotmart</span><span data-medio="mercadopago whatsapp" hidden>nos escribes</span> dentro de los 7 días y te devuelven el 100%.</p>
@@ -366,14 +369,18 @@
         <div class="faq">
           <details><summary>¿Entro a todo o hay cursos bloqueados?<svg class="i"><use href="#abajo"/></svg></summary>
             <div><p>Entras a todo: diplomados, HIFU, peeling, microneedling, acné, cosmiatría y el resto del catálogo. El plan de 2 meses y el de 3 incluyen exactamente lo mismo.</p></div></details>
-          <details><summary>¿Desde cuándo se cuentan los 2 o 3 meses?<svg class="i"><use href="#abajo"/></svg></summary>
-            <div><p>Desde el día en que pagas. Por eso conviene entrar cuando sepas que vas a tener tiempo para estudiar.</p></div></details>
+          <details><summary>¿Desde cuándo se cuentan los 60 días?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Desde el día en que pagas, y lo mismo en el plan de 3 meses. Por eso conviene entrar cuando sepas que vas a tener tiempo para estudiar.</p></div></details>
           <details><summary>¿Se vuelve a cobrar solo? ¿Cómo lo cancelo?<svg class="i"><use href="#abajo"/></svg></summary>
             <div><div data-medio="hotmart"><p>Sí: al terminar el período se renueva por el mismo plan. Si no quieres seguir, la cancelas antes desde tu cuenta de Hotmart.</p></div><div data-medio="mercadopago" hidden><p>Sí: al terminar el período se renueva por el mismo plan. Si no quieres seguir, la cancelas antes desde tu cuenta de Mercado Pago.</p></div><div data-medio="whatsapp" hidden><p>No. Pagas el período por WhatsApp y, cuando termina, decides si lo renuevas.</p></div></div></details>
           <details><summary>Cuando termina mi plan, ¿me quedan las clases?<svg class="i"><use href="#abajo"/></svg></summary>
             <div><p>No: el acceso dura lo que dura tu plan. Si quieres quedarte con todo para siempre, eso es Lifetime. <a class="link" data-wsp="lifetime" data-lugar="preguntas" href="#">Pregúntale a Matteo</a> cuál te conviene.</p></div></details>
+          <details><summary>Todavía no atiendo pacientes. ¿Es para mí?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>LIFE+ está pensada para quien ya atiende, aunque sean uno o dos pacientes por semana, y quiere resolver mejor cada caso. Si todavía no tienes práctica, puede que no sea lo que necesitas ahora: <a class="link" data-wsp="dudas" data-lugar="preguntas" href="#">escríbele a Matteo</a> y te dice por dónde empezar.</p></div></details>
+          <details><summary>¿Puedo descargar las clases?<svg class="i"><use href="#abajo"/></svg></summary>
+            <div><p>Los manuales y el material en PDF se descargan. Los videos se ven en la plataforma, todos los días y a la hora que quieras mientras dure tu plan.</p></div></details>
           <details><summary>¿Hay plan mensual?<svg class="i"><use href="#abajo"/></svg></summary>
-            <div><p>Hoy los planes son de 2 y de 3 meses. El de 3 sale menos por mes.</p></div></details>
+            <div><p>Ya no. Como cuenta Dianela en la clase, en 30 días no llegabas a estudiar y aplicar, por eso ahora el plan es de 60 días. También hay uno de 3 meses, que sale menos por mes.</p></div></details>
           <details><summary>¿Los certificados están incluidos?<svg class="i"><use href="#abajo"/></svg></summary>
             <div><p>Sí. Recibes el certificado digital de cada formación que completes. Acredita lo que estudiaste y no reemplaza una habilitación: eso depende de las normas de tu país.</p></div></details>
           <details><summary>¿Quién responde mis dudas?<svg class="i"><use href="#abajo"/></svg></summary>
@@ -384,6 +391,24 @@
             <div><p>Es 100 % online. Después de pagar te llega el acceso al correo y entras desde la app o la web de Hotmart, en el celular o la computadora, a la hora que quieras.</p></div></details>
           <details><summary>¿Cómo pago desde mi país?<svg class="i"><use href="#abajo"/></svg></summary>
             <div><div data-medio="hotmart"><p>Pagas en Hotmart, en la moneda de tu país: con tarjeta, PayPal y los medios locales que haya disponibles. Antes de pagar ves el total.</p></div><div data-medio="mercadopago" hidden><p>En pesos, por Mercado Pago. Cuando terminas, le envías el comprobante a Matteo y te activa el acceso.</p></div><div data-medio="whatsapp" hidden><p>Toca “Quiero empezar ya” y le escribes a Matteo por WhatsApp: te dice cómo pagar desde Venezuela y te activa el acceso.</p></div></div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quién enseña -->
+    <section class="seccion" id="quien" data-evento="vio_quien">
+      <div class="envoltura quien-grilla">
+        <img class="quien-foto" src="../assets/img/dianela.jpg" alt="Dianela Draganov" width="640" height="640" loading="lazy">
+        <div class="quien-texto">
+          <span class="eyebrow">Quién te enseña</span>
+          <h2>Dianela Draganov, fundadora de Coach Estético</h2>
+          <p>Profesional de la estética y mercadóloga. En 2014 fundó Coach Estético con una misión clara: formar profesionales con ética, coherencia y sentido común.</p>
+          <p>En sus clases no hay recetas para memorizar: hay criterio para decidir qué necesita cada paciente.</p>
+          <div class="quien-datos">
+            <div><b>2014</b><span>año en que nació Coach Estético</span></div>
+            <div><b>+6.500</b><span>alumnas formadas</span></div>
+            <div><b>+20</b><span>países con alumnas</span></div>
+          </div>
         </div>
       </div>
     </section>
@@ -411,10 +436,10 @@
   </div>
   <a class="wsp-flotante" id="wsp-flotante" data-wsp="dudas" data-lugar="botón flotante" href="#" aria-label="Escribir a Matteo por WhatsApp" hidden><svg class="i"><use href="#whatsapp"/></svg></a>
 
-  <script src="config.js?v=6"></script>
-  <script src="../assets/js/origen.js?v=6"></script>
-  <script src="../assets/js/precios.js?v=6"></script>
-  <script src="../assets/js/compras.js?v=6"></script>
-  <script src="../assets/js/vsl.js?v=6"></script>
+  <script src="config.js?v=7"></script>
+  <script src="../assets/js/origen.js?v=7"></script>
+  <script src="../assets/js/precios.js?v=7"></script>
+  <script src="../assets/js/compras.js?v=7"></script>
+  <script src="../assets/js/vsl.js?v=7"></script>
 </body>
 </html>

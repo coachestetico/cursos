@@ -8,25 +8,27 @@ const CONFIG = {
   metaPixel: "",
 
   video: {
-    youtube: "-rm4GYKBWXE",
-    ofertaSegundo: 1980,  // 33:00, cuando Dianela empieza a presentar los planes (el video dura 42 min)
-    duracion: "42 min",
+    youtube: "vjGVFBYrXZg",
+    anterior: "-rm4GYKBWXE", // el video que estaba antes: quien lo había visto empieza este desde cero
+    ofertaSegundo: 903,   // 15:03, cuando Dianela dice "¿cuál es la propuesta?" (el video dura 18:35)
+    duracion: "18 min",
     portada: ""
   },
   botonOferta: "Ver qué incluye LIFE+",
 
-  pago: "https://pay.hotmart.com/Y107763293A?off=7pm0w91r&checkoutMode=6",
-  precio: { valor: "159", moneda: "USD", lista: "", detalle: "", hasta: "" },
+  pago: "https://pay.hotmart.com/Y107763293A?off=ihyid3ia&checkoutMode=6",
+  precio: { valor: "127", moneda: "USD", lista: "", detalle: "", hasta: "" },
 
-  // Los planes: la persona elige y cambian el precio y el botón. "elegido" es el que aparece marcado.
+  // Los planes: la persona elige y cambian el precio y el botón. "elegido" es el que aparece marcado
+  // (el de 2 meses, porque es el que Dianela presenta en el video: 60 días por USD 127).
   planes: [
     {
-      nombre: "2 meses", valor: "127", detalle: "Se renueva cada 2 meses · la cancelas cuando quieras",
+      nombre: "2 meses", valor: "127", etiqueta: "El de la clase", elegido: true, detalle: "60 días de acceso · se renueva cada 2 meses y la cancelas cuando quieras",
       pago: "https://pay.hotmart.com/Y107763293A?off=ihyid3ia&checkoutMode=6",
       regiones: { AR: { valor: "195.000", pago: "https://mpago.la/17YdwZM" }, VE: { wsp: "venezuela2" } }
     },
     {
-      nombre: "3 meses", valor: "159", etiqueta: "Menos por mes", elegido: true, detalle: "Se renueva cada 3 meses · la cancelas cuando quieras",
+      nombre: "3 meses", valor: "159", etiqueta: "Menos por mes", detalle: "Se renueva cada 3 meses · la cancelas cuando quieras",
       pago: "https://pay.hotmart.com/Y107763293A?off=7pm0w91r&checkoutMode=6",
       regiones: { AR: { valor: "245.000", pago: "https://mpago.la/2x7vuYL" }, VE: { wsp: "venezuela3" } }
     }
@@ -35,7 +37,7 @@ const CONFIG = {
   // Los países que no están acá pagan en Hotmart, en su moneda (assets/js/precios.js).
   regiones: {
     AR: { medio: "mercadopago", simbolo: "$", montoFijo: true, aviso: "Se renueva al terminar el período y la cancelas cuando quieras." },
-    VE: { medio: "whatsapp", wsp: "venezuela3", detalle: "Te activamos el acceso al confirmar el pago" }
+    VE: { medio: "whatsapp", wsp: "venezuela2", detalle: "Te activamos el acceso al confirmar el pago" }
   },
 
   whatsapp: {

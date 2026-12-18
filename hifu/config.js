@@ -8,10 +8,11 @@ const CONFIG = {
   metaPixel: "",
 
   video: {
-    youtube: "",          // id del video de YouTube cuando Fran lo suba (lo que va después de v=)
-    ofertaAntes: 300,     // la propuesta se abre estos segundos antes del final (300 = 5 minutos)
+    youtube: "t_lpEAMzJMY", // id del video de YouTube (lo que va después de v=)
+    hastaSegundo: 1892,   // 31:32: ahí empieza a hablar de la clase en vivo del 31 de mayo, que ya pasó (el video dura 34:29)
+    ofertaAntes: 300,     // la propuesta se abre estos segundos antes de ese corte (300 = 5 minutos)
     ofertaSegundo: 0,     // o en un segundo exacto del video (si es mayor que 0, manda este)
-    duracion: "",         // texto en la portada, por ejemplo "31 min"
+    duracion: "31 min",   // texto en la portada
     portada: ""           // imagen de portada (la de Fran), por ejemplo "portada.webp"
   },
 
